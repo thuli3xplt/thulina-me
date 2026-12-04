@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thulina Dissanayake</title>
+  <meta name="description" content="Thulina Dissanayake — cybersecurity student at NSBM. SOC monitoring, cloud security, and offensive security.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0c0b'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-size='16' fill='%23eceae3'%3Et%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="mark" href="#top">thulina<span>.me</span></a>
+      <nav aria-label="Page">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="writeups.html">Writeups</a></li>
+          <li><a href="#record">Record</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">NSBM Green University · Sri Lanka</p>
+        <h1 class="glitch">Thulina<br>Dissanayake</h1>
+        <p class="lede">
+          Cybersecurity undergraduate in a BIT major affiliated with Victoria University.
+          I split time between SOC monitoring — QRadar, Microsoft Sentinel, Fortinet —
+          and the offensive work that makes those alerts readable: labs, CTFs, and small security tools.
+        </p>
+        <p class="seeking">Open to SOC, cloud security, and penetration testing.</p>
+        <ul class="hero-links">
+          <li><a href="mailto:thulinaanujaya@gmail.com">Email</a></li>
+          <li><a href="https://github.com/thuli3xplt" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/thulina-dissanayake" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <img src="portrait.jpg" width="1200" height="1600" alt="Thulina Dissanayake seated with a laptop">
+      </figure>
+    </section>
+
+    <!--
+      Add a project: copy an <article class="row"> and edit it.
+      Put a real URL on the "Source" link, or delete that line if it is not public yet.
+    -->
+    <section class="wrap section" id="projects">
+      <div class="section-head">
+        <h2 class="glitch" data-text="Projects">Projects</h2>
+        <p>Things I have built and run.</p>
+      </div>
+
+      <div class="rows">
+        <article class="row">
+          <span class="idx">01</span>
+          <div>
+            <div class="row-top">
+              <h3>R3CONIT</h3>
+              <span class="kind">Recon</span>
+            </div>
+            <p>
+              Open-source Python tool that runs a full-port Nmap scan, service and version detection,
+              Gobuster, and ffuf as one workflow. Rate limits cool down and retry on their own, and each
+              target writes into its own folder so the notes stay reproducible.
+            </p>
+            <p class="tags">Python · Nmap · Gobuster · ffuf</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <span class="idx">02</span>
+          <div>
+            <div class="row-top">
+              <h3>Banking platform</h3>
+              <span class="kind">Hack to Night 3.0</span>
+            </div>
+            <p>
+              First place with a team at Hack to Night 3.0, the overnight hackathon and buildathon
+              hosted by FOSS Community NSBM. The build was a banking app on Spring Boot and Auth0,
+              deployed on AWS, with encryption, a support chatbot, and transaction analytics.
+            </p>
+            <p class="tags">Spring Boot · Auth0 · AWS</p>
+            <p class="more"><a href="https://github.com/thuli3xplt/Bank-app-Hack-to-night-3.0-" target="_blank" rel="noopener">Source</a></p>
+          </div>
+        </article>
+
+        <article class="row">
+          <span class="idx">03</span>
+          <div>
+            <div class="row-top">
+              <h3>Live CTF hosting</h3>
+              <span class="kind">Cloud</span>
+            </div>
+            <p>
+              Virtual machines on Azure, set up and looked after as live CTF challenge infrastructure.
+              On AWS, the same habit: IAM, EC2 security groups, and S3 permissions. Studying toward AZ-900.
+            </p>
+            <p class="tags">Azure · AWS · IAM · EC2 · S3</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <span class="idx">04</span>
+          <div>
+            <div class="row-top">
+              <h3>SUKUN4</h3>
+              <span class="kind">C2 · Lab</span>
+            </div>
+            <p>
+              A lab command-and-control framework for Windows, built for systems I own or have written
+              permission to test. It has a Tkinter operator console with a live output view and a
+              single-file Windows implant that supports remote shell, background jobs, file transfer,
+              screenshots, and desktop control.
+            </p>
+            <p class="tags">Python · Tkinter · PyInstaller · v1.1.0</p>
+            <p class="more"><a href="https://github.com/thuli3xplt/SUKUN4" target="_blank" rel="noopener">Source</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="competitions">
+      <div class="section-head">
+        <h2 class="glitch" data-text="Competitions">Competitions</h2>
+        <p>CTFs and hackathons.</p>
+      </div>
+
+      <ul class="plain placements">
+        <li>Capture the Throne <span>2nd runner-up · CCCI, NSBM · 2026</span></li>
+        <li>Hack to Night 3.0 <span>1st place · FOSS Community NSBM</span></li>
+        <li>Cyber Quest <span>3rd place finalist · IEEE, IIT</span></li>
+        <li>Zero Day CTF <span>5th place finalist · SLTC</span></li>
+        <li>ZeroX Underworld <span>5th place · ZeroX Club</span></li>
+        <li>Advent of Cyber 2025 <span>Completed · TryHackMe</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap section" id="record">
+      <div class="section-head">
+        <h2 class="glitch" data-text="Record">Record</h2>
+        <p>Study, certificates, and the tools I use.</p>
+      </div>
+
+      <div class="record">
+        <div>
+          <h3>Education</h3>
+          <p class="strong">BIT, Major in Cyber Security</p>
+          <p>NSBM Green University<br>Affiliated with Victoria University, Australia</p>
+          <p class="fine">GPA 3.02 / 4.0 · Year 1 through Year 2, Semester 1</p>
+        </div>
+
+        <div>
+          <h3>Certifications</h3>
+          <ul class="plain">
+            <li>Certified Artificial Intelligence Security &amp; Risk <span>CAISR</span></li>
+            <li>Certified Web Red Team Analyst <span>WEB-RTA</span></li>
+            <li>Advent of Cyber 2025 <span>TryHackMe</span></li>
+            <li>Love at First Breach <span>TryHackMe</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Stack</h3>
+          <p class="fine">Languages</p>
+          <p>Bash, Python, Java</p>
+          <p class="fine">Platforms</p>
+          <p>IBM QRadar, Microsoft Sentinel, Fortinet, Azure, AWS</p>
+          <p class="fine">Tools</p>
+          <p>Nmap, Burp Suite, Wireshark, Metasploit, ffuf, Gobuster, Subfinder, Ghidra, IDA, x64dbg, Steghide</p>
+          <p class="fine">Practice</p>
+          <p>TryHackMe, Hack The Box, PortSwigger Academy</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap close" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2 class="glitch" data-text="If the work fits, write.">If the work fits, write.</h2>
+      <a class="mail" href="mailto:thulinaanujaya@gmail.com">thulinaanujaya@gmail.com</a>
+      <ul class="hero-links">
+        <li><a href="https://github.com/thuli3xplt" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/thulina-dissanayake" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="tel:+94756246466">+94 75 624 6466</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Thulina Dissanayake</span>
+    <span>2026</span>
+  </footer>
+</body>
+</html>
