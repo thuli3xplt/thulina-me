@@ -43,6 +43,26 @@
 
       <div class="rows">
         <article class="row">
+          <span class="idx">AD</span>
+          <div>
+            <div class="row-top">
+              <h3><a href="https://tasty-hyena-f8a.notion.site/Kitsune-HackSmarter-4433178a75d2807cbe1efbc5e18292bc" target="_blank" rel="noopener">Kitsune</a></h3>
+              <span class="kind">Hack Smarter</span>
+            </div>
+            <p>
+              Started with Guest SMB access and discovered a Password Safe database, which revealed
+              valid credentials. Used AD CS enumeration to identify an ESC13 vulnerability, obtained
+              certificate-based authentication, and gained access to schlop through Active Directory
+              permissions. Recovered more credentials from a PowerShell credential file, accessed
+              pebble, and extracted the svc_gmsa$ gMSA hash. With Backup Operators privileges,
+              pulled the DC SAM, SECURITY, and SYSTEM hives, then used Impacket SecretsDump for
+              local NTLM hashes, machine account credentials, and LSA secrets.
+            </p>
+            <p class="tags">Active Directory · AD CS · ESC13 · Dec 2026</p>
+          </div>
+        </article>
+
+        <article class="row">
           <span class="idx">Windows</span>
           <div>
             <div class="row-top">
